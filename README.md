@@ -16,7 +16,7 @@ Accuracy fell from about 99.8% to 22% or lower. Training with labelled target
 data brought Random Forest back to 82.7%.
 
 ## Experience
-- QA / Data Analyst, Alorica: worked with CSAT, DSAT and first contact resolution metrics
+- Quality Analyst, Alorica (Macy's and DoorDash accounts): quality audits, root-cause analysis and SQL/Excel reporting
 
 ## Education
 - MSc Data Science, University of Chester
