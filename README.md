@@ -1,16 +1,24 @@
-## Hi there 👋
+# Anubhav Mundappillil Vinod
 
-<!--
-**anubhav116/anubhav116** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst with an MSc in Data Science from the University of Chester and
+experience in customer service quality analysis. Interested in data analytics,
+data science and security analytics roles in the UK.
 
-Here are some ideas to get you started:
+## Skills
+- **Analysis and BI:** SQL, Power BI
+- **Programming:** Python (pandas, NumPy, Matplotlib, Seaborn)
+- **Machine learning:** scikit-learn, TensorFlow/Keras
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+**[Cross-Dataset Cyberattack Classification](https://github.com/anubhav116/cross-dataset-intrusion-detection)**
+Tested whether attack classifiers trained on one network dataset work on another.
+Accuracy fell from about 99.8% to 22% or lower. Training with labelled target
+data brought Random Forest back to 82.7%.
+
+## Experience
+- QA / Data Analyst, Alorica: worked with CSAT, DSAT and first contact resolution metrics
+
+## Education
+- MSc Data Science, University of Chester
+- Advanced Certificate in Data Science and Business Intelligence, IIIT Bangalore / upGrad
+- BSc Forensic Science, Garden City University, Bangalore
