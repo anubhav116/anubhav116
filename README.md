@@ -9,7 +9,12 @@ data science and security analytics roles in the UK.
 - **Programming:** Python (pandas, NumPy, Matplotlib, Seaborn)
 - **Machine learning:** scikit-learn, TensorFlow/Keras
 
-## Featured project
+## Featured projects
+**[Customer Support Satisfaction Analysis](https://github.com/anubhav116/customer-support-csat-analysis)**
+Asked what drives bad support ratings across 85,907 survey responses from a public
+dataset, using SQL and Python. Bad ratings rose from 8.9% when first responses took
+up to 5 minutes to 36.3% when they took over 24 hours.
+
 **[Cross-Dataset Cyberattack Classification](https://github.com/anubhav116/cross-dataset-intrusion-detection)**
 Tested whether attack classifiers trained on one network dataset work on another.
 Accuracy fell from about 99.8% to 22% or lower. Training with labelled target
